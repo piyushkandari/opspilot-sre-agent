@@ -1,0 +1,4 @@
+2026-11-25 16:39:50 INFO  api.server Starting worker pid=1842
+2026-11-25 16:40:19 WARN  db.pool Active connections reached 95/100
+2026-11-25 16:40:44 ERROR api.orders psycopg.OperationalError: FATAL: sorry, too many clients already
+2026-11-25 16:40:45 ERROR api.orders Returning HTTP 500 Internal Server Error on POST /api/v1/orders

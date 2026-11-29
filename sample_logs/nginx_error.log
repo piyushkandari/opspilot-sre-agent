@@ -1,0 +1,4 @@
+2026/11/25 16:40:11 [info] 412#412: *88 client 10.0.1.14 connected to /api/v1/checkout
+2026/11/25 16:41:02 [error] 412#412: *91 connect() failed (111: Connection refused) while connecting to upstream, client: 10.0.1.14, server: api.opspilot.local, request: "POST /api/v1/checkout HTTP/1.1", upstream: "http://127.0.0.1:8080/api/v1/checkout"
+2026/11/25 16:41:05 [error] 412#412: *92 connect() failed (111: Connection refused) while connecting to upstream, upstream: "http://127.0.0.1:8080/api/v1/checkout"
+2026/11/25 16:41:06 [warn] 412#412: *92 returning HTTP 502 Bad Gateway to client
